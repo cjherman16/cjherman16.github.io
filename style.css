@@ -295,6 +295,8 @@ main > section:not(.hero) > h2 {
 .compare { display: grid; gap: .5rem; }
 .compare.pair { grid-template-columns: 1fr 1fr; gap: 1rem; }
 .compare.pair img { aspect-ratio: 4 / 3; object-fit: cover; }
+.compare.wide-pair { max-width: 52rem; margin: 0; }
+.compare.wide-pair img { aspect-ratio: auto; object-fit: contain; border: 0; }
 
 /* Sherwin-Williams results */
 .results {
