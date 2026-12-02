@@ -187,7 +187,8 @@ main > section:not(.hero) > h2 {
   background: #fff;
   border: 1px solid var(--rule);
 }
-.project-figure.wide { max-width: 52rem; }
+.project-figure.cutout img { border: 0; background: none; max-height: none; object-fit: contain; }
+.project-figure.wide { max-width: 52rem; grid-column: 1 / -1; }
 .project-figure.wide img { max-height: none; object-fit: contain; }
 
 .project-figure figcaption {
@@ -295,7 +296,7 @@ main > section:not(.hero) > h2 {
 .compare { display: grid; gap: .5rem; }
 .compare.pair { grid-template-columns: 1fr 1fr; gap: 1rem; }
 .compare.pair img { aspect-ratio: 4 / 3; object-fit: cover; }
-.compare.wide-pair { max-width: 52rem; margin: 0; }
+.compare.wide-pair { max-width: 52rem; margin: 0; grid-column: 1 / -1; }
 .compare.wide-pair img { aspect-ratio: auto; object-fit: contain; border: 0; }
 
 /* Sherwin-Williams results */
