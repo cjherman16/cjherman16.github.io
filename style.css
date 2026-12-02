@@ -187,6 +187,9 @@ main > section:not(.hero) > h2 {
   background: #fff;
   border: 1px solid var(--rule);
 }
+.project-figure.wide { max-width: 52rem; }
+.project-figure.wide img { max-height: none; object-fit: contain; }
+
 .project-figure figcaption {
   margin-top: .6rem;
   font-family: var(--display);
