@@ -293,6 +293,7 @@ main > section:not(.hero) > h2 {
   font-size: .85rem;
   color: var(--muted);
 }
+.steps > li > .step-figure { max-width: 28rem; }
 .compare { display: grid; gap: .5rem; }
 .compare.pair { grid-template-columns: 1fr 1fr; gap: 1rem; }
 .compare.pair img { aspect-ratio: 4 / 3; object-fit: cover; }
