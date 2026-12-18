@@ -189,6 +189,7 @@ main > section:not(.hero) > h2 {
 }
 .project-figure.cutout img { border: 0; background: none; max-height: none; object-fit: contain; }
 .project-figure.wide { max-width: 52rem; grid-column: 1 / -1; }
+.project-figure.wide.fea { max-width: 34rem; }
 .project-figure.wide img { max-height: none; object-fit: contain; }
 
 .project-figure figcaption {

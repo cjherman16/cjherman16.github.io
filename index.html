@@ -197,14 +197,20 @@
         <li>
           <article class="project has-figure">
             <div class="project-text">
-              <h3>Forward-swept balsa wing</h3>
+              <h3>Forward-swept wing structure (FEA)</h3>
               <p class="meta">Fall 2026, Advanced Strength of Materials (MECH 305), team of three</p>
-              <p class="desc">We designed a lightweight balsa wing with 30° forward sweep that resists twisting under lift. After FEA benchmarks of solid straight and swept wings, each of us designed an internal structure in SolidWorks. The team chose my box-spar design: a closed box centered on the quarter chord with six ribs. At 17.99&nbsp;g it was the lightest option (the solid wing weighed 88&nbsp;g), its shear center sits about 3&nbsp;mm from the load line so lift causes little twist, and its peak stress of 4.39&nbsp;MPa stayed within the 12.1&nbsp;MPa strength of medium-density balsa.</p>
-              <ul class="tags" aria-label="Tools used"><li>SolidWorks</li><li>FEA</li><li>Laser cutting</li></ul>
+              <p class="desc">We designed a lightweight balsa wing with 30° forward sweep that resists twisting under lift. I ran the swept solid-wing benchmark, then designed a box-spar internal structure that the team selected: at 17.99&nbsp;g it was the lightest of three designs, with its shear center about 3&nbsp;mm from the load line.</p>
+              <p class="desc">To improve it, I added a closed torsion cell behind the box spar, since torsional rigidity grows with the square of the enclosed area. For 4.78&nbsp;g of added mass, tip deflection dropped about 34%, twist fell from 2.9° to 2.3°, and peak stress dropped from 4.39 to 3.24&nbsp;MPa.</p>
+              <p class="desc">We planned to laser cut and build the wing, but two of the lab's three laser cutters went down, so the project ended at the analysis stage.</p>
+              <ul class="tags" aria-label="Tools used"><li>SolidWorks</li><li>FEA</li><li>Thin-walled structures</li></ul>
             </div>
             <figure class="project-figure">
-              <img src="images/balsa-wing-box-spar.jpg" alt="Finite element mesh of the box-spar wing showing ribs, the quarter-chord load and the fixed root" loading="lazy" width="742" height="479">
-              <figcaption>My box-spar design with the quarter-chord load and fixed root</figcaption>
+              <img src="images/balsa-wing-render.jpg" alt="SolidWorks model of the box-spar wing structure with ribs, shown in perspective" loading="lazy" width="770" height="279">
+              <figcaption>My box-spar wing structure</figcaption>
+            </figure>
+            <figure class="project-figure wide fea">
+              <img src="images/balsa-wing-modified-fea.jpg" alt="FEA vertical displacement plot of the modified wing, with tip probes reading about 22.4 mm at the leading edge and 16.9 mm at the trailing edge" loading="lazy" width="975" height="739">
+              <figcaption>Modified wing under the 10&nbsp;N quarter-chord load: 22.4&nbsp;mm leading-edge and 16.9&nbsp;mm trailing-edge tip deflection</figcaption>
             </figure>
           </article>
         </li>
